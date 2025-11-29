@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Авторизація</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Авторизація / Реєстрація</h2>
+
+        <!-- Форма реєстрації користувача -->
+        <h3>Реєстрація користувача</h3>
+        <form id="registerForm">
+            <div class="input-group">
+                <label>Ім'я:</label>
+                <input type="text" id="regName" placeholder="Введіть ім'я" required>
+            </div>
+            <div class="input-group">
+                <label>Email:</label>
+                <input type="email" id="regEmail" placeholder="example@gmail.com" required>
+            </div>
+            <div class="input-group">
+                <label>Пароль:</label>
+                <input type="password" id="regPassword" placeholder="Введіть пароль" required>
+            </div>
+            <button type="submit">Зареєструватися</button>
+        </form>
+
+        <hr>
+
+        <!-- Вхід користувача -->
+        <h3>Вхід користувача</h3>
+        <form id="loginUserForm">
+            <div class="input-group">
+                <label>Email:</label>
+                <input type="email" id="loginUserEmail" required>
+            </div>
+            <div class="input-group">
+                <label>Пароль:</label>
+                <input type="password" id="loginUserPassword" required>
+            </div>
+            <button type="submit">Увійти як користувач</button>
+        </form>
+
+        <hr>
+
+        <!-- Вхід адміністратора -->
+        <h3>Вхід адміністратора</h3>
+        <form id="loginAdminForm">
+            <div class="input-group">
+                <label>Адмін Email:</label>
+                <input type="email" id="loginAdminEmail" placeholder="admin@site.com" required>
+            </div>
+            <div class="input-group">
+                <label>Пароль:</label>
+                <input type="password" id="loginAdminPassword" placeholder="Admin123!" required>
+            </div>
+            <button type="submit">Увійти як адмін</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
